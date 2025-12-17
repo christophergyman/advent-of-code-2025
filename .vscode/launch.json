@@ -10,7 +10,7 @@
             "request": "launch",
             "program": "${workspaceFolder}/out/build/default/day1",
             "args": [],
-            "cwd": "${workspaceFolder}",
+            "cwd": "${workspaceFolder}/",
             "preLaunchTask": "build",
             "stopOnEntry": false,
             "console": "integratedTerminal"

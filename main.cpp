@@ -1,5 +1,7 @@
 #include <iostream>
 #include <string>
+#include <fstream>
+#include <vector>
 
 // env variables
 int start = 0;
@@ -37,10 +39,21 @@ int moveLeft(int moveAmount, int currentPosition, int end){
 }
 
 // code that reads text file into array
+void readAndTurnElfDocument(std::string documentLocation){
+    std::string myText;
+    std::ifstream MyReadFile(documentLocation);
+    while (getline (MyReadFile, myText)) {
+        std::cout << myText << "\n";
+    }
+    MyReadFile.close();
+}
+
 
 int main(void){
     std::cout << "starting...\n";
-    int answer = moveRight(8, startPos, end);
-    std::cout << "New position: " << answer << "\n";
+
+    std::string documentLocation = "src/day1/input.txt";
+    readAndTurnElfDocument(documentLocation);
+
     return 0;
 }
