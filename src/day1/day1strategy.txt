@@ -1,0 +1,22 @@
+
+
+
+
+
+
+
+
+
+Need to unlock password to get into door.
+
+
+Dial with arrow, around num 0-99
+
+Document has sequence of rotations, one per line
+
+L, left lower #
+R, right higher #
+#; How many steps in that direction
+
+Dial starts at pointing at 50
+
